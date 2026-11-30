@@ -1,20 +1,22 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "inventory": {
-    "count": 46,
+    "count": 48,
     "stale": [],
     "orphans": [
+      "tsumitate-waku-120-koeru",
+      "nisa-baikyaku-go-zeikin",
       "nisa-haitou-haibun-houhou-kakunin",
       "nisa-seicho-waku-1200-keisan",
       "nisa-seicho-waku-taisho-gai",
       "nisa-haitou-haibun-houhou-henkou",
       "nisa-tsumitate-waku-toshishintaku-erabikata"
     ],
-    "chars": 130035
+    "chars": 137319
   },
   "gsc": null,
   "generation": {
-    "attempted": 29,
+    "attempted": 32,
     "problems": {
       "nisa-haitou-tax-20315-rei": [
         "根拠なし: 年間10万円の配当なら約2万円、50万円なら約10万円が税金で引かれる",
@@ -53,10 +55,16 @@
         "根拠なし: 払出しをした場合、その分の非課税保有限度額（600万円の枠）は復活します",
         "根拠なし: 18歳以上の年間投資枠120万円（つみたて）＋240万円（成長）",
         "根拠なし: 18歳以上の生涯投資枠1,800万円"
+      ],
+      "nisa-18sai-kaishi-timing": [
+        "根拠なし: 「18歳になった翌年の1月から」という表現が複数箇所にあるが、事実は「18歳になる年の翌年」ではなく「その年の1月1日時点で18歳であれば、その年の1月から開設できる」。記事中の説明では2006年生まれの人が2025年1月から開設できるとしているが、これは18歳になった翌年ではなく、18歳である年の1月1日からである",
+        "根拠なし: 「高校3年生の間は開設できず、卒業後の年（多くの場合は進学・就職の年）から利用開始となります」という記述は、4月〜12月生まれの場合は高校3年生の1月から開設できるケースもあり得るため不正確",
+        "根拠なし: 「18歳の誕生日を迎えた後、次の年の1月1日から開設できる」という早見表の説明は誤り。正しくは「18歳になる年の翌年の1月1日」だが、より正確には「その年の1月1日時点で18歳以上であれば、その年の1月から開設可能」"
       ]
     },
     "drafts": [
       "nisa-1800-nenrei-jikan",
+      "nisa-18sai-kaishi-timing",
       "nisa-18sai-mimansha-riyou",
       "nisa-baikyaku-sonohi-waku",
       "nisa-haitou-tax-20315-rei",

@@ -1,4 +1,4 @@
-# 週次レポート 2026-12-14
+# 週次レポート 2026-12-21
 
 ## サマリー
 - 公開記事: 48本（合計 約137,319字）
@@ -15,10 +15,10 @@
 - nisa-tsumitate-waku-toshishintaku-erabikata
 
 ## 事実データの鮮度（data/facts.yaml）
-- すべて90日以内に確認済み
+- 要再確認: nisa_frames（92日前）, nisa_lifetime（92日前）, nisa_book_value（92日前）, nisa_reuse（92日前）, nisa_permanent（92日前）, nisa_age（92日前）, nisa_tax（92日前）, nisa_dividend_tax（92日前）, nisa_loss（92日前）, tsumitate_products（92日前）, tsumitate_requirements（92日前）, growth_lump（92日前）, dividend_method（92日前）, nisa_kids（92日前）, tsumitate_expansion_2027（92日前）, tokutei_loss（92日前）
 
 ## 自動生成の状況
-- 試行したトピック: 34件
+- 試行したトピック: 36件
 - 公開に至らなかったもの:
   - nisa-haitou-tax-20315-rei: ['根拠なし: 年間10万円の配当なら約2万円、50万円なら約10万円が税金で引かれる', '根拠なし: 年間50万円の配当なら約10万円、年間100万円なら約20万円の税金が非課税になる', '根拠なし: 複数の証券会社に口座がある場合、どれか1社で「株式数比例配分方式」を選ぶと、他の証券会社でも自動的にこの方式に統一される', '根拠なし: 海外株式（米国株など）の配当は、現地で課税された後に日本の口座に入金される。NISA口座でも現地課税分は引かれるが、日本での課税（20.315%）は免除される']
   - nisa-kouza-henkou-timing: ['根拠なし: 金融機関を変更する際に「勘定廃止通知書」または「非課税口座廃止通知書」が発行されるという具体的な書類名と手続き', '根拠なし: 変更手続きに税務署の審査が必要という制度上のプロセス', '根拠なし: 変更前の金融機関で買った資産が元の金融機関に残り、非課税期間が変わらず保有し続けられるという資産の扱い', '根拠なし: 同じ年の途中で変更できないという制限', '根拠なし: 変更したい年が始まる前に手続きを済ませる必要があるというタイミングのルール', '根拠なし: NISA口座の開設や変更に手数料がかからないという記述', '根拠なし: 売却した資産の購入時の金額（簿価）が生涯投資枠から差し引かれるという簿価管理の仕組み', '根拠なし: 課税口座は複数の金融機関で持てるという制度上の記述']
@@ -30,6 +30,8 @@
   - nisa-18sai-kaishi-timing: ['根拠なし: 「18歳になった翌年の1月から」という表現が複数箇所にあるが、事実は「18歳になる年の翌年」ではなく「その年の1月1日時点で18歳であれば、その年の1月から開設できる」。記事中の説明では2006年生まれの人が2025年1月から開設できるとしているが、これは18歳になった翌年ではなく、18歳である年の1月1日からである', '根拠なし: 「高校3年生の間は開設できず、卒業後の年（多くの場合は進学・就職の年）から利用開始となります」という記述は、4月〜12月生まれの場合は高校3年生の1月から開設できるケースもあり得るため不正確', '根拠なし: 「18歳の誕生日を迎えた後、次の年の1月1日から開設できる」という早見表の説明は誤り。正しくは「18歳になる年の翌年の1月1日」だが、より正確には「その年の1月1日時点で18歳以上であれば、その年の1月から開設可能」']
   - nisa-kodomo-oya-hikidashi: error: API呼び出しに失敗: HTTP 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations"},"request_id":"req_011ChmZUy9Mto8bzHY3CNB1u"}
   - nisa-seicho-waku-reit-etf: error: API呼び出しに失敗: HTTP 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations"},"request_id":"req_011Ci1Ndfn7M22sBqgswNe2Y"}
+  - nisa-baikyaku-eki-zeikin-kakutei: error: API呼び出しに失敗: HTTP 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations"},"request_id":"req_011Ci8E1yESDrjvse5NoXvMA"}
+  - nisa-nenkan-waku-tsukawanai-kurikoshi: error: API呼び出しに失敗: HTTP 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations"},"request_id":"req_011CiDuQ2NNcWJJjG5W2Jd92"}
 - content/drafts/ にある下書き: nisa-1800-nenrei-jikan, nisa-18sai-kaishi-timing, nisa-18sai-mimansha-riyou, nisa-baikyaku-sonohi-waku, nisa-haitou-tax-20315-rei, nisa-kadai-kouza-sonetsu-kurikoshi, nisa-kouza-henkou-timing（目視確認のうえ、問題なければ content/articles/ へ移動して公開）
 
 ## 検索流入（Search Console 直近28日）

@@ -1,4 +1,4 @@
-# 週次レポート 2026-12-21
+# 週次レポート 2026-12-28
 
 ## サマリー
 - 公開記事: 48本（合計 約137,319字）
@@ -15,10 +15,10 @@
 - nisa-tsumitate-waku-toshishintaku-erabikata
 
 ## 事実データの鮮度（data/facts.yaml）
-- 要再確認: nisa_frames（92日前）, nisa_lifetime（92日前）, nisa_book_value（92日前）, nisa_reuse（92日前）, nisa_permanent（92日前）, nisa_age（92日前）, nisa_tax（92日前）, nisa_dividend_tax（92日前）, nisa_loss（92日前）, tsumitate_products（92日前）, tsumitate_requirements（92日前）, growth_lump（92日前）, dividend_method（92日前）, nisa_kids（92日前）, tsumitate_expansion_2027（92日前）, tokutei_loss（92日前）
+- 要再確認: nisa_frames（99日前）, nisa_lifetime（99日前）, nisa_book_value（99日前）, nisa_reuse（99日前）, nisa_permanent（99日前）, nisa_age（99日前）, nisa_tax（99日前）, nisa_dividend_tax（99日前）, nisa_loss（99日前）, tsumitate_products（99日前）, tsumitate_requirements（99日前）, growth_lump（99日前）, dividend_method（99日前）, nisa_kids（99日前）, tsumitate_expansion_2027（99日前）, tokutei_loss（99日前）
 
 ## 自動生成の状況
-- 試行したトピック: 36件
+- 試行したトピック: 37件
 - 公開に至らなかったもの:
   - nisa-haitou-tax-20315-rei: ['根拠なし: 年間10万円の配当なら約2万円、50万円なら約10万円が税金で引かれる', '根拠なし: 年間50万円の配当なら約10万円、年間100万円なら約20万円の税金が非課税になる', '根拠なし: 複数の証券会社に口座がある場合、どれか1社で「株式数比例配分方式」を選ぶと、他の証券会社でも自動的にこの方式に統一される', '根拠なし: 海外株式（米国株など）の配当は、現地で課税された後に日本の口座に入金される。NISA口座でも現地課税分は引かれるが、日本での課税（20.315%）は免除される']
   - nisa-kouza-henkou-timing: ['根拠なし: 金融機関を変更する際に「勘定廃止通知書」または「非課税口座廃止通知書」が発行されるという具体的な書類名と手続き', '根拠なし: 変更手続きに税務署の審査が必要という制度上のプロセス', '根拠なし: 変更前の金融機関で買った資産が元の金融機関に残り、非課税期間が変わらず保有し続けられるという資産の扱い', '根拠なし: 同じ年の途中で変更できないという制限', '根拠なし: 変更したい年が始まる前に手続きを済ませる必要があるというタイミングのルール', '根拠なし: NISA口座の開設や変更に手数料がかからないという記述', '根拠なし: 売却した資産の購入時の金額（簿価）が生涯投資枠から差し引かれるという簿価管理の仕組み', '根拠なし: 課税口座は複数の金融機関で持てるという制度上の記述']
@@ -31,7 +31,8 @@
   - nisa-kodomo-oya-hikidashi: error: API呼び出しに失敗: HTTP 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations"},"request_id":"req_011ChmZUy9Mto8bzHY3CNB1u"}
   - nisa-seicho-waku-reit-etf: error: API呼び出しに失敗: HTTP 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations"},"request_id":"req_011Ci1Ndfn7M22sBqgswNe2Y"}
   - nisa-baikyaku-eki-zeikin-kakutei: error: API呼び出しに失敗: HTTP 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations"},"request_id":"req_011Ci8E1yESDrjvse5NoXvMA"}
-  - nisa-nenkan-waku-tsukawanai-kurikoshi: error: API呼び出しに失敗: HTTP 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations"},"request_id":"req_011CiDuQ2NNcWJJjG5W2Jd92"}
+  - nisa-nenkan-waku-tsukawanai-kurikoshi: error: API呼び出しに失敗: HTTP 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations"},"request_id":"req_011CiMYbQR5MiKCVDm54WS4T"}
+  - nisa-haitou-haibun-houhou-zenbun-nisa: error: API呼び出しに失敗: HTTP 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations"},"request_id":"req_011CiTBubKF34dJgUECdFLdm"}
 - content/drafts/ にある下書き: nisa-1800-nenrei-jikan, nisa-18sai-kaishi-timing, nisa-18sai-mimansha-riyou, nisa-baikyaku-sonohi-waku, nisa-haitou-tax-20315-rei, nisa-kadai-kouza-sonetsu-kurikoshi, nisa-kouza-henkou-timing（目視確認のうえ、問題なければ content/articles/ へ移動して公開）
 
 ## 検索流入（Search Console 直近28日）
